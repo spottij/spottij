@@ -1,4 +1,4 @@
-[[<p align="center">
+<p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3VwY2Z3M3A0d3g3cHZpczZ5M3R5N3E4YjB0N2p5NWhzZ3Z3Ynd6ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Y2zO6mKscL6X7iYv6w/giphy.gif" alt="Cyberpunk Tech Banner" width="100%" />
 </p>
 
