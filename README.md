@@ -1,25 +1,52 @@
-# Hi! I'm Spottij 👋
+# Hi there, I'm Vlad (spottij) 👋
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajdmbTZ0cTM4aWgzcGp0Y2VrYjVtN2h3YjJuZ2k4ZDY1dmVvMDd5cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SnVZO1N0Wo6u4/giphy.gif" width="400" />
+An undergraduate Computer Science student at UrFU (Faculty of Mathematics and Mechanics). Deeply invested in Linux ecosystem development, low-level networking, and building RFC-compliant protocols from scratch.
+
+---
+
+### 🛠️ Tech Stack & Tooling
+
+<!-- Programming Languages -->
+![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
+
+<!-- OS & Environment -->
+![](https://img.shields.io/badge/Fedora_Linux-3C6EB4?style=for-the-badge&logo=fedora&logoColor=white)
+![](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+*   **Networking & Protocols:** Custom implementations of SNTP, caching DNS (RFC 1035), and IMAP mail parsers.
+*   **Package Management & Sysadmin:** Advanced utilization of `dnf` / `dnf5`, shell scripting, and environment automation.
+
+---
+
+### 🚀 Core Projects
+
+*   **[DNS-CACHE](https://github.com/spottij/DNS_SERVER)**
+    *   *Concept:* Caching DNS server strictly built according to RFC 1035.
+    *   *Features:* Autonomous binary packet parsing, robust local caching, and handling of `A`, `AAAA`, and `PTR` records.
+*   **[DiskUsage CLI](https://github.com/spottij/diskusage)**
+    *   *Concept:* A cross-platform high-performance console utility for fast directory analysis and disk space benchmarking.
+    *   *Features:* Async tree-model generation and precise size formatting.
+*   **[SNTP-Server](https://github.com/spottij)**
+    *   *Concept:* A lightweight, custom Python-based Simple Network Time Protocol server.
+    *   *Features:* Precise handling of time synchronization requests with secondary upstream servers.
+*   **[IMAP Mail Tool](https://github.com/spottij)**
+    *   *Concept:* Backend script for secure mailbox authentication and precise MIME header decoding.
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=spottij&show_icons=true&theme=tokyonight&count_private=true" alt="Vlad's GitHub Stats" height="180px" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=spottij&layout=compact&theme=tokyonight&langs_count=6" alt="Top Languages" height="180px" />
 </p>
 
-I am a Computer Science / Math & Mechanics student passionate about systems programming, network protocol development, and CLI utility optimization. I closely work within the Linux environment (Fedora).
-
 ---
 
-### 🛠 Tech Stack
-* **Programming Languages:** Python, Java, Scala
-* **Networking & Protocols:** Custom implementations (SNTP server, caching DNS RFC-1035, IMAP mail parser)
-* **Tools & OS:** Git, GitHub, Fedora Linux (`dnf5`), Bash
+### 🤝 Connect with Me
 
----
-
-### 🚀 Featured Projects
-* **DNS-CACHE** — A caching DNS server built strictly according to RFC 1035, featuring autonomous request processing from a local cache.
-* **DiskUsage CLI** — A cross-platform console utility designed for fast disk space analysis and directory size benchmarking.
-* **SNTP-Server** — A lightweight custom Python-based Simple Network Time Protocol server handling NTP requests.
-* **IMAP Mail Tool** — A backend script for parsing and fetching mail headers, supporting secure authentication via third-party IMAP servers.
-
----
-📫 **Contact:** Connect with me via GitHub Issues or Telegram.
+*   **Telegram:** [@spottij](https://t.me/spottij)
+*   **Inquiries:** Open an Issue or ping me directly for networking/systems collaboration.
