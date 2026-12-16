@@ -1,49 +1,84 @@
-# Hi there, I'm spottij👋
+# 👋 Hi, I'm a Software Developer
 
-An undergraduate Computer Science student at UrFU (Faculty of Mathematics and Mechanics). Deeply invested in Linux ecosystem development, low-level networking, and building RFC-compliant protocols from scratch.
+### Building CRM systems, business applications & automation tools.
 
----
-
-### 🛠️ Tech Stack & Tooling
-
-![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
-
-![](https://img.shields.io/badge/Fedora_Linux-3C6EB4?style=for-the-badge&logo=fedora&logoColor=white)
-![](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-* **Networking & Protocols:** Custom implementations of SNTP, caching DNS (RFC 1035), and IMAP mail parsers.
-* **Package Management & Sysadmin:** Advanced utilization of `dnf` / `dnf5`, shell scripting, and environment automation.
+I develop software solutions designed to solve real business problems — from custom CRM systems to desktop applications and automation platforms.
 
 ---
 
-### 🚀 Core Projects
+## 🚀 Featured Projects
 
-* **[DNS-CACHE](https://github.com/spottij/DNS_SERVER)**
-  * *Concept:* Caching DNS server strictly built according to RFC 1035.
-  * *Features:* Autonomous binary packet parsing, robust local caching, and handling of `A`, `AAAA`, and `PTR` records.
-* **[DiskUsage CLI](https://github.com/spottij/diskusage)**
-  * *Concept:* A cross-platform high-performance console utility for fast directory analysis and disk space benchmarking.
-  * *Features:* Async tree-model generation and precise size formatting.
-* **[SNTP-Server](https://github.com/spottij)**
-  * *Concept:* A lightweight, custom Python-based Simple Network Time Protocol server.
-  * *Features:* Precise handling of time synchronization requests with secondary upstream servers.
-* **[IMAP Mail Tool](https://github.com/spottij)**
-  * *Concept:* Backend script for secure mailbox authentication and precise MIME header decoding.
+### KoreaServiceCRM
+**CRM system for automotive service businesses**
+
+- Customer and vehicle management
+- Work orders and scheduling
+- Inventory and spare parts tracking
+- Employee roles and permissions
+- Activity logging
+
+**Tech stack:** React · TypeScript · Node.js · Express · PostgreSQL · Docker
+
+[View repository](https://github.com/spottij/KoreaServiceCRM)
+
+### LeadHunter
+**Business lead discovery and prospecting platform**
+
+- Company discovery
+- Search and lead collection
+- Lead management
+- Business prospect analysis
+
+**Tech stack:** Python · FastAPI · React · TypeScript · SQLite · SearXNG
+
+*Currently in development.*
+
+### IslandWind11
+**Windows desktop application**
+
+An experimental desktop application built with WPF and .NET 8.
+
+**Tech stack:** C# · .NET 8 · WPF
 
 ---
 
-### 📊 Activity & Streak
+## 🛠 Tech Stack
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=spottij&theme=tokyonight&hide_border=true&mode=lines" alt="GitHub Streak" width="100%" />
-</p>
+**Languages**
+
+Python · JavaScript · TypeScript · C#
+
+**Frontend**
+
+React · HTML · CSS
+
+**Backend**
+
+Node.js · Express · FastAPI
+
+**Databases**
+
+PostgreSQL · SQLite · SQL
+
+**Tools**
+
+Git · GitHub · Docker · VS Code
 
 ---
 
-### 🤝 Connect with Me
+## 🎯 What I Do
 
-* **Telegram:** [@spottij](https://t.me/spottij)
-* **Inquiries:** Open an Issue or ping me directly for networking/systems collaboration.)
+- Custom CRM development
+- Business process automation
+- Desktop software development
+- Web application development
+- Database design and integration
+- Existing software improvement and maintenance
+
+---
+
+## 🤝 Open to Collaboration
+
+Interested in building useful software, solving business challenges and working on interesting projects.
+
+**Let's build something useful.**
